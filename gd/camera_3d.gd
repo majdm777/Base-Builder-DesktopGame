@@ -9,9 +9,11 @@ extends Node3D
 @export var max_z := 200.0
 
 @export var min_zoom := 25
-@export var max_zoom := 200
+@export var max_zoom := 1000
 
 @export var focus_zoom := 65.0
+
+
 var _focus_tween : Tween
 
 func _ready() -> void:
