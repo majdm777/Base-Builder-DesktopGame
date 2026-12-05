@@ -1,12 +1,11 @@
 class_name HexMap
 extends Node3D
 
-@export var grass_scene: PackedScene
-@export var ramp_scene: PackedScene
+@export var tiles: Array[TileDef] = []
+var tile_lookup := {}   # id -> TileDef
 @export var map_width := 20          # size for a NEW map (or a resize, see below)
 @export var map_height := 20
 @export var resize_to_export_size := false   # tick once to grow/crop the saved map, then untick
-@export var ramp_angle_offset := 0.0         # degrees, calibrated later
 
 const MAX_LEVEL := 2
 const TILE_WIDTH := 20.0        # across the flats (x direction)
@@ -22,6 +21,12 @@ var nodes := {}   # Vector2i(q, r) -> spawned tile node
 
 
 func _ready():
+	if tiles.is_empty():
+		push_error("Add at least one TileDef to the Tiles array")
+		return
+	for t in tiles:
+		tile_lookup[t.id] = t
+
 	var want_w = map_width
 	var want_h = map_height
 	if load_map():   # this sets map_width/map_height from the file
@@ -125,16 +130,14 @@ func build_cell(coord: Vector2i):
 		nodes[coord].queue_free()
 	var cell: HexCell = cells[coord]
 
-	var scene = grass_scene
-	var extra_angle := 0.0
-	if cell.terrain == &"ramp" and ramp_scene != null:
-		scene = ramp_scene
-		extra_angle = ramp_angle_offset
+	var def: TileDef = tile_lookup.get(cell.terrain)
+	if def == null:
+		def = tiles[0]   # unknown type in the file: fall back to the first tile
 
-	var tile = scene.instantiate()
+	var tile = def.scene.instantiate()
 	add_child(tile)
 	tile.position = hex_to_world(coord, cell.height)
-	tile.rotation.y = cell.rotation * deg_to_rad(60.0) + deg_to_rad(extra_angle)
+	tile.rotation.y = cell.rotation * deg_to_rad(60.0) + deg_to_rad(def.angle_offset)
 	nodes[coord] = tile
 
 

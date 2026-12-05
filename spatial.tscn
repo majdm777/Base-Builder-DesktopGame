@@ -9,11 +9,15 @@
 [ext_resource type="PackedScene" uid="uid://c42aeiyw66dc3" path="res://Scenes/RecourceProducers/Trees/tree.tscn" id="6_u7lc8"]
 [ext_resource type="Script" uid="uid://cuymj1vq36qje" path="res://gd/GameUI_SideMenu.gd" id="7_h2366"]
 [ext_resource type="Theme" uid="uid://rbpdaho5neo2" path="res://Scenes/Interface/ui_theme.tres" id="7_pij2x"]
+[ext_resource type="Script" uid="uid://dfe8sl5d41ma" path="res://Scenes/Map/hexa_map.gd" id="7_u33rn"]
 [ext_resource type="Script" uid="uid://b3pkj3s5bu2j7" path="res://gd/EntityInfo.gd" id="8_7s1p8"]
 [ext_resource type="Script" uid="uid://vj2cyqmm0wsd" path="res://gd/EnemySpawnPoint.gd" id="8_h2366"]
+[ext_resource type="Script" uid="uid://6foxf6mxxwhs" path="res://Scenes/Map/tile_def.gd" id="8_vg73f"]
+[ext_resource type="Resource" uid="uid://g4lrauyhpe5o" path="res://Scenes/Map/tiles/grass.tres" id="9_3eam0"]
 [ext_resource type="Script" uid="uid://dqxl01ak8w4b5" path="res://gd/res_handle.gd" id="10_2lfnd"]
 [ext_resource type="Texture2D" uid="uid://c16w3lka5qgem" path="res://Assets/Icon/IconGodotNode/white/icon_visibility.png" id="10_5tnxy"]
 [ext_resource type="Texture2D" uid="uid://c0ju020mpymuq" path="res://Assets/Icon/Shikashi's Fantasy Icons Pack v2/#2 - Transparent Icons & Drop Shadow.png" id="10_33nm3"]
+[ext_resource type="Resource" uid="uid://bb72f4h48o8mn" path="res://Scenes/Map/tiles/ramp.tres" id="10_dgorl"]
 [ext_resource type="Script" uid="uid://btm6f5j2sd3r7" path="res://gd/buildable_info.gd" id="11_jr5po"]
 [ext_resource type="Script" uid="uid://bkqskvxim57sa" path="res://gd/pop_handle.gd" id="12_pcflx"]
 [ext_resource type="Script" uid="uid://dp7yleary6pck" path="res://Scenes/Interface/population_bar.gd" id="13_isvsb"]
@@ -557,6 +561,8 @@ navigation_mesh = SubResource("NavigationMesh_4lt0l")
 
 [node name="testing" type="Node3D" parent="Map" unique_id=455845757]
 transform = Transform3D(0.9999999, 4.5332627e-12, 5.820766e-11, 4.5119464e-12, 0.9999999, 0, 2.910383e-11, -5.820766e-11, 0.99999976, -55.05032, 22.94231, 59.9759)
+script = ExtResource("7_u33rn")
+tiles = Array[ExtResource("8_vg73f")]([ExtResource("9_3eam0"), ExtResource("10_dgorl")])
 
 [node name="EnemySpawnPoint" type="Node3D" parent="." unique_id=1920704200]
 

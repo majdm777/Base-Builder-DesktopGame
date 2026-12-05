@@ -1,14 +1,15 @@
 [gd_scene format=3 uid="uid://dhbgkhd0bxcq0"]
 
 [ext_resource type="Script" uid="uid://d3echljccc271" path="res://Scenes/Map/map_editor.gd" id="1_a0tk4"]
-[ext_resource type="PackedScene" uid="uid://dke1lhw7i4yh6" path="res://Scenes/Map/grass.tscn" id="2_a0tk4"]
+[ext_resource type="Script" uid="uid://6foxf6mxxwhs" path="res://Scenes/Map/tile_def.gd" id="2_i5arm"]
 [ext_resource type="Script" uid="uid://beokcq0705qe6" path="res://gd/camera_3d.gd" id="3_a0tk4"]
-[ext_resource type="PackedScene" uid="uid://bfqvvrbykdxi2" path="res://Scenes/Map/Cliff_grass.tscn" id="3_r3fl7"]
+[ext_resource type="Resource" uid="uid://g4lrauyhpe5o" path="res://Scenes/Map/tiles/grass.tres" id="3_wc5p8"]
+[ext_resource type="Resource" uid="uid://bb72f4h48o8mn" path="res://Scenes/Map/tiles/ramp.tres" id="4_jsk3o"]
+[ext_resource type="ArrayMesh" uid="uid://bcjrrqugnyw8c" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/tiles/roads/hex_road_L.obj" id="5_jka67"]
 
 [node name="hexamap" type="Node3D" unique_id=990319642]
 script = ExtResource("1_a0tk4")
-grass_scene = ExtResource("2_a0tk4")
-ramp_scene = ExtResource("3_r3fl7")
+tiles = Array[ExtResource("2_i5arm")]([ExtResource("3_wc5p8"), ExtResource("4_jsk3o")])
 
 [node name="Node3D" type="Node3D" parent="." unique_id=626517826]
 script = ExtResource("3_a0tk4")
@@ -17,5 +18,9 @@ script = ExtResource("3_a0tk4")
 transform = Transform3D(1, 0, 0, 0, 0.7878823, 0.61582583, 0, -0.61582583, 0.7878823, 205, 300, 450)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1751609712]
-transform = Transform3D(-0.65076596, 0.75927836, 0, -0.75927836, -0.65076596, 0, 0, 0, 1, -124.08447, 247.61467, 0)
-light_energy = 5.355
+transform = Transform3D(-0.65076596, 0.75927836, 0, -0.17331487, -0.14854553, 0.9735996, 0.73923314, 0.63358545, 0.22826262, 3.742859, 247.61479, -212.02039)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=72804607]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+visible = false
+mesh = ExtResource("5_jka67")

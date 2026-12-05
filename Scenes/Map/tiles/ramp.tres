@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="TileDef" format=3 uid="uid://bb72f4h48o8mn"]
+
+[ext_resource type="PackedScene" uid="uid://bfqvvrbykdxi2" path="res://Scenes/Map/tiles_scenes/Cliff_grass.tscn" id="1_ogfp5"]
+[ext_resource type="Script" uid="uid://6foxf6mxxwhs" path="res://Scenes/Map/tile_def.gd" id="1_p143b"]
+
+[resource]
+script = ExtResource("1_p143b")
+id = &"ramp"
+scene = ExtResource("1_ogfp5")
+is_ramp = true
+metadata/_custom_type_script = "uid://6foxf6mxxwhs"
