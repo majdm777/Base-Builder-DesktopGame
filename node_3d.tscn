@@ -6,10 +6,20 @@
 [ext_resource type="Resource" uid="uid://g4lrauyhpe5o" path="res://Scenes/Map/tiles/grass.tres" id="3_wc5p8"]
 [ext_resource type="Resource" uid="uid://bb72f4h48o8mn" path="res://Scenes/Map/tiles/ramp.tres" id="4_jsk3o"]
 [ext_resource type="ArrayMesh" uid="uid://bcjrrqugnyw8c" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/tiles/roads/hex_road_L.obj" id="5_jka67"]
+[ext_resource type="Resource" uid="uid://dr3t3370p471i" path="res://Scenes/Map/tiles/road.tres" id="5_wc5p8"]
+[ext_resource type="Resource" uid="uid://dlfivifaij68u" path="res://Scenes/Map/tiles/road_ramp-A.tres" id="6_tcnuu"]
+[ext_resource type="Resource" uid="uid://c3ev1b8bbes7u" path="res://Scenes/Map/tiles/road-B.tres" id="7_tuemg"]
+[ext_resource type="Resource" uid="uid://ckbtk84nxs120" path="res://Scenes/Map/tiles/road-C.tres" id="8_i0g27"]
+[ext_resource type="Resource" uid="uid://bpq18dm2fwkyk" path="res://Scenes/Map/tiles/road-D.tres" id="9_ealrb"]
+[ext_resource type="Resource" uid="uid://1qtjk7n2243g" path="res://Scenes/Map/tiles/road-E.tres" id="10_jsnrv"]
+[ext_resource type="Resource" uid="uid://ckiyyig7187on" path="res://Scenes/Map/tiles/road-F.tres" id="11_lggff"]
+[ext_resource type="Resource" uid="uid://2w0tcgvdy832" path="res://Scenes/Map/tiles/road-G.tres" id="12_s0gvp"]
+[ext_resource type="Resource" uid="uid://vqxtmknwo4ep" path="res://Scenes/Map/tiles/road-H.tres" id="13_vxd74"]
+[ext_resource type="Resource" uid="uid://bfcem7g5nr2f" path="res://Scenes/Map/tiles/road-I.tres" id="14_dhlwf"]
 
 [node name="hexamap" type="Node3D" unique_id=990319642]
 script = ExtResource("1_a0tk4")
-tiles = Array[ExtResource("2_i5arm")]([ExtResource("3_wc5p8"), ExtResource("4_jsk3o")])
+tiles = Array[ExtResource("2_i5arm")]([ExtResource("3_wc5p8"), ExtResource("4_jsk3o"), ExtResource("5_wc5p8"), ExtResource("6_tcnuu"), ExtResource("7_tuemg"), ExtResource("8_i0g27"), ExtResource("9_ealrb"), ExtResource("10_jsnrv"), ExtResource("11_lggff"), ExtResource("12_s0gvp"), ExtResource("13_vxd74"), ExtResource("14_dhlwf")])
 
 [node name="Node3D" type="Node3D" parent="." unique_id=626517826]
 script = ExtResource("3_a0tk4")

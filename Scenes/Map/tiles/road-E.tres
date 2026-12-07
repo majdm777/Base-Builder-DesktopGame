@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="TileDef" format=3 uid="uid://1qtjk7n2243g"]
+
+[ext_resource type="PackedScene" uid="uid://jm408201r2sm" path="res://Scenes/Map/tiles_scenes/road-E.tscn" id="1_ja50v"]
+[ext_resource type="Script" uid="uid://6foxf6mxxwhs" path="res://Scenes/Map/tile_def.gd" id="2_7gvby"]
+
+[resource]
+script = ExtResource("2_7gvby")
+id = &"road-E"
+scene = ExtResource("1_ja50v")
+metadata/_custom_type_script = "uid://6foxf6mxxwhs"

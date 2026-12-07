@@ -93,7 +93,7 @@
 		"-2,10": {
 			"height": 0,
 			"rotation": 0,
-			"terrain": "grass"
+			"terrain": "road"
 		},
 		"-2,11": {
 			"height": 0,
@@ -131,8 +131,8 @@
 			"terrain": "grass"
 		},
 		"-2,18": {
-			"height": 0,
-			"rotation": 0,
+			"height": 2,
+			"rotation": 1,
 			"terrain": "grass"
 		},
 		"-2,19": {
@@ -173,42 +173,42 @@
 		"-3,10": {
 			"height": 0,
 			"rotation": 0,
-			"terrain": "grass"
+			"terrain": "road"
 		},
 		"-3,11": {
 			"height": 0,
-			"rotation": 0,
-			"terrain": "grass"
+			"rotation": 2,
+			"terrain": "road"
 		},
 		"-3,12": {
 			"height": 0,
-			"rotation": 0,
-			"terrain": "grass"
+			"rotation": 2,
+			"terrain": "road"
 		},
 		"-3,13": {
 			"height": 0,
-			"rotation": 0,
-			"terrain": "grass"
+			"rotation": 2,
+			"terrain": "road"
 		},
 		"-3,14": {
 			"height": 0,
-			"rotation": 0,
-			"terrain": "grass"
+			"rotation": 5,
+			"terrain": "ramp"
 		},
 		"-3,15": {
-			"height": 0,
-			"rotation": 0,
-			"terrain": "grass"
+			"height": 1,
+			"rotation": 5,
+			"terrain": "road"
 		},
 		"-3,16": {
-			"height": 0,
-			"rotation": 0,
-			"terrain": "grass"
+			"height": 1,
+			"rotation": 5,
+			"terrain": "road"
 		},
 		"-3,17": {
 			"height": 0,
-			"rotation": 0,
-			"terrain": "grass"
+			"rotation": 2,
+			"terrain": "ramp"
 		},
 		"-3,18": {
 			"height": 0,

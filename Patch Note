@@ -107,3 +107,4 @@ V1.0.2.18: added the design and the functionality of the hospital still need to 
             _ V1.0.2.18.1 : now the soldier can go to the Infirmaries to heal if there is nothing to do , also added a function that force the soldier to go to heal , that can be activated through a button in the soldier ui (later ).
 
 V1.0.2.19: implementing the map using a table of cells and each cell represent a tile and save it in a file
+            - V1.0.2.19.1 : added the road tiles still need to add more tiles (rivers , base)
