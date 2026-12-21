@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bwl5aqcpiuykg"
+path="res://.godot/imported/ship_red_accent.obj-87c77062e61e3b4f3827d5737d8f83a4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ship_red_accent.obj-87c77062e61e3b4f3827d5737d8f83a4.mesh"]
+
+source_file="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/units/red/ship_red_accent.obj"
+dest_files=["res://.godot/imported/ship_red_accent.obj-87c77062e61e3b4f3827d5737d8f83a4.mesh", "res://.godot/imported/ship_red_accent.obj-87c77062e61e3b4f3827d5737d8f83a4.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

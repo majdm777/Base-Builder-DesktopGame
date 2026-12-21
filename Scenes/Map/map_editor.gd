@@ -11,6 +11,8 @@ var panel: PanelContainer
 var buttons: Array[Button] = []
 var warn_mat: StandardMaterial3D
 
+const EXPORT_PATH := "res://maps/map_built.tscn"
+
 
 func _ready():
 	super._ready()
@@ -74,7 +76,7 @@ func refresh_ghost():
 
 
 func update_label():
-	label.text = "Tile: %s   Level: %d   Rotation: %d\nClick palette or 1-9 | Z / X prev / next | Q/E level | R rotate (Shift+R back) | LMB place | RMB reset | K save" % [selected.id, place_level, place_rotation]
+	label.text = "Tile: %s   Level: %d   Rotation: %d\nClick palette or 1-9 | Z / X prev / next | Q/E level | R rotate (Shift+R back) | LMB place on this level | RMB remove from this level | K save | B export" % [selected.id, place_level, place_rotation]
 
 
 # ---------- HOVER / PLACE ----------
@@ -95,35 +97,35 @@ func _process(_delta):
 	ghost.rotation.y = place_rotation * deg_to_rad(60.0) + deg_to_rad(selected.angle_offset)
 
 
+# the hex under the mouse, measured on the plane of the selected level
 func pick_hex(mouse_pos: Vector2):
 	var cam = get_viewport().get_camera_3d()
 	if cam == null:
 		return null
 	var from = cam.project_ray_origin(mouse_pos)
 	var dir = cam.project_ray_normal(mouse_pos)
-	for level in range(MAX_LEVEL, -1, -1):
-		var plane_y = to_global(Vector3(0, level * LEVEL_HEIGHT, 0)).y
-		var hit = Plane(Vector3.UP, plane_y).intersects_ray(from, dir)
-		if hit == null:
-			continue
-		var coord = world_to_hex(to_local(hit))
-		if cells.has(coord) and cells[coord].height == level:
-			return coord
+	var plane_y = to_global(Vector3(0, place_level * LEVEL_HEIGHT, 0)).y
+	var hit = Plane(Vector3.UP, plane_y).intersects_ray(from, dir)
+	if hit == null:
+		return null
+	var coord = world_to_hex(to_local(hit))
+	if cells.has(coord):
+		return coord
 	return null
 
 
 func place(coord: Vector2i):
 	var c: HexCell = cells[coord]
-	c.terrain = selected.id
-	c.height = place_level
-	c.rotation = place_rotation
-	build_cell(coord)
+	c.set_tile(place_level, selected.id, place_rotation)
+	build_tile(coord, place_level)
 	mark_ramps()
 
 
-func reset_cell(coord: Vector2i):
-	cells[coord] = HexCell.new()
-	build_cell(coord)
+# removes only the tile on the selected level, other levels stay
+func remove_tile(coord: Vector2i):
+	var c: HexCell = cells[coord]
+	c.clear_tile(place_level)
+	build_tile(coord, place_level)
 	mark_ramps()
 
 
@@ -136,19 +138,57 @@ func make_warn_mat():
 	warn_mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 
 
-func ramp_is_valid(coord: Vector2i) -> bool:
+# a ramp is valid when the hex it points up to has a tile one level higher
+func ramp_is_valid(coord: Vector2i, level: int) -> bool:
 	var c: HexCell = cells[coord]
-	var up = coord + DIRS[c.rotation]
-	return cells.has(up) and cells[up].height == c.height + 1
+	var up = coord + DIRS[c.rot[level]]
+	return cells.has(up) and cells[up].has_tile(level + 1)
 
 
 func mark_ramps():
+	for key in nodes:
+		var coord := Vector2i(key.x, key.y)
+		var level: int = key.z
+		var c: HexCell = cells[coord]
+		var def = tile_lookup.get(c.terrain[level])
+		var bad = def != null and def.is_ramp and not ramp_is_valid(coord, level)
+		for mi in nodes[key].find_children("*", "MeshInstance3D", true, false):
+			mi.material_overlay = warn_mat if bad else null
+
+
+# -----------export-----------------
+
+func export_scene():
+	var root = Node3D.new()
+	root.name = "BuiltMap"
+	var count := 0
 	for coord in cells:
 		var c: HexCell = cells[coord]
-		var def = tile_lookup.get(c.terrain)
-		var bad = def != null and def.is_ramp and not ramp_is_valid(coord)
-		for mi in nodes[coord].find_children("*", "MeshInstance3D", true, false):
-			mi.material_overlay = warn_mat if bad else null
+		for level in HexCell.LEVELS:
+			if not c.has_tile(level):
+				continue
+			var def: TileDef = tile_lookup.get(c.terrain[level])
+			if def == null:
+				def = tiles[0]
+			var tile = def.scene.instantiate()
+			tile.name = "Tile_%d_%d_%d" % [coord.x, coord.y, level]
+			root.add_child(tile)
+			tile.owner = root   # only the tile root, so it stays an instance of your .glb
+			tile.position = hex_to_world(coord, level)
+			tile.rotation.y = c.rot[level] * deg_to_rad(60.0) + deg_to_rad(def.angle_offset)
+			tile.set_meta("coord", coord)
+			tile.set_meta("terrain", String(c.terrain[level]))
+			tile.set_meta("level", level)
+			tile.set_meta("height", level)   # kept so anything reading the old meta still works
+			tile.set_meta("buildable", def.buildable)
+			tile.add_to_group("map_tile", true)   # true = saved in the scene file
+			count += 1
+	var packed = PackedScene.new()
+	var err = packed.pack(root)
+	if err == OK:
+		err = ResourceSaver.save(packed, EXPORT_PATH)
+	root.free()
+	print("Exported %d tiles to %s (error code %d, 0 = OK)" % [count, EXPORT_PATH, err])
 
 
 # ---------- INPUT ----------
@@ -160,7 +200,7 @@ func _unhandled_input(event):
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			place(hover)
 		elif event.button_index == MOUSE_BUTTON_RIGHT:
-			reset_cell(hover)
+			remove_tile(hover)
 	elif event is InputEventKey and event.pressed and not event.echo:
 		var k = event.keycode
 		if k >= KEY_1 and k <= KEY_9:
@@ -178,4 +218,6 @@ func _unhandled_input(event):
 			place_rotation = posmod(place_rotation + (-1 if event.shift_pressed else 1), 6)
 		elif k == KEY_K:
 			save_map()
+		elif k == KEY_B:
+			export_scene()
 		update_label()

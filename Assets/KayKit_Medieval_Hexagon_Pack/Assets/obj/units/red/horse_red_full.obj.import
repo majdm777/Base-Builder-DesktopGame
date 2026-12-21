@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://v81b124rxfla"
+path="res://.godot/imported/horse_red_full.obj-917afc921ec7090275aab1a1c6de086b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/horse_red_full.obj-917afc921ec7090275aab1a1c6de086b.mesh"]
+
+source_file="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/units/red/horse_red_full.obj"
+dest_files=["res://.godot/imported/horse_red_full.obj-917afc921ec7090275aab1a1c6de086b.mesh", "res://.godot/imported/horse_red_full.obj-917afc921ec7090275aab1a1c6de086b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

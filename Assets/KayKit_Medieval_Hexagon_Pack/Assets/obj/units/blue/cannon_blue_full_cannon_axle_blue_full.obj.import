@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bs0s47vvb2uuw"
+path="res://.godot/imported/cannon_blue_full_cannon_axle_blue_full.obj-fe70a5dd37c380f86c770c1464de99dd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cannon_blue_full_cannon_axle_blue_full.obj-fe70a5dd37c380f86c770c1464de99dd.mesh"]
+
+source_file="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/units/blue/cannon_blue_full_cannon_axle_blue_full.obj"
+dest_files=["res://.godot/imported/cannon_blue_full_cannon_axle_blue_full.obj-fe70a5dd37c380f86c770c1464de99dd.mesh", "res://.godot/imported/cannon_blue_full_cannon_axle_blue_full.obj-fe70a5dd37c380f86c770c1464de99dd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

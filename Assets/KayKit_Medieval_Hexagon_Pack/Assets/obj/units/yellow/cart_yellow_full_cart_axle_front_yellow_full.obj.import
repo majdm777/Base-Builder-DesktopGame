@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dwr00lxwerqr"
+path="res://.godot/imported/cart_yellow_full_cart_axle_front_yellow_full.obj-dc8fb7d6840368ca5adb697e170dc4be.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cart_yellow_full_cart_axle_front_yellow_full.obj-dc8fb7d6840368ca5adb697e170dc4be.mesh"]
+
+source_file="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/units/yellow/cart_yellow_full_cart_axle_front_yellow_full.obj"
+dest_files=["res://.godot/imported/cart_yellow_full_cart_axle_front_yellow_full.obj-dc8fb7d6840368ca5adb697e170dc4be.mesh", "res://.godot/imported/cart_yellow_full_cart_axle_front_yellow_full.obj-dc8fb7d6840368ca5adb697e170dc4be.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

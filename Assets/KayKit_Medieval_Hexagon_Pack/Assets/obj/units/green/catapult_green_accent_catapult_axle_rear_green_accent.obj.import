@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://blsojoj1y6iwu"
+path="res://.godot/imported/catapult_green_accent_catapult_axle_rear_green_accent.obj-138af19bae6ffcaa145f9dfe1ddfdafa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/catapult_green_accent_catapult_axle_rear_green_accent.obj-138af19bae6ffcaa145f9dfe1ddfdafa.mesh"]
+
+source_file="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/units/green/catapult_green_accent_catapult_axle_rear_green_accent.obj"
+dest_files=["res://.godot/imported/catapult_green_accent_catapult_axle_rear_green_accent.obj-138af19bae6ffcaa145f9dfe1ddfdafa.mesh", "res://.godot/imported/catapult_green_accent_catapult_axle_rear_green_accent.obj-138af19bae6ffcaa145f9dfe1ddfdafa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
