@@ -1,22 +1,20 @@
-
 extends Node
 
-# Add this as an Autoload (Project Settings > Autoload) so it's available globally,
-# e.g. as "NavChunks".
+# Autoload "NavChunks".
 #
-# Usage when a building is placed or removed:
-#   NavChunks.rebake_affected_chunks(building_aabb)
+# When a building is placed or removed:
+#   await NavChunks.rebake_affected_chunks(building_aabb)
 #
-# building_aabb should be in world space. It's a good idea to pad it outward a
-# bit (e.g. by your unit's agent radius) so the navmesh edge regenerates cleanly
-# right up to the building's footprint.
+# building_aabb is in world space. Only the GROUND regions are rebaked,
+# since buildings stand on ground (road and water regions never change at runtime).
+# The chunk layout (origin and size) is read from the Navigation node, where
+# chunk_grid_generator.gd stores it, so the numbers are never typed twice.
 
-# Must match the values used in chunk_grid_generator.gd
-const MAP_MIN := Vector2(-250.07, -254.09)
-const CHUNK_SIZE := Vector2(100.0, 100.0)
+var map_min := Vector2.ZERO
+var chunk_size := Vector2(100.0, 100.0)
 
 var navigation_node: Node
-var chunks: Dictionary = {}          # Vector2i -> NavigationRegion3D
+var chunks: Dictionary = {}          # Vector2i -> NavigationRegion3D (ground regions only)
 var _baking: Dictionary = {}         # Vector2i -> bool, chunks currently baking
 var _pending: Dictionary = {}        # Vector2i -> bool, another bake was requested mid-bake
 
@@ -25,16 +23,22 @@ func _ready() -> void:
 	if navigation_node == null:
 		push_error("NavChunks: no node named 'Navigation' found under the current scene.")
 		return
+	if navigation_node.has_meta("chunk_origin") and navigation_node.has_meta("chunk_size"):
+		map_min = navigation_node.get_meta("chunk_origin")
+		chunk_size = navigation_node.get_meta("chunk_size")
+	else:
+		push_error("NavChunks: the Navigation node has no chunk_origin/chunk_size, run chunk_grid_generator.gd again.")
+		return
 	for child in navigation_node.get_children():
-		if child is NavigationRegion3D and child.name.begins_with("chunk_"):
-			var parts := child.name.trim_prefix("chunk_").split("_")
+		if child is NavigationRegion3D and child.name.begins_with("ground_"):
+			var parts := child.name.trim_prefix("ground_").split("_")
 			var coord := Vector2i(int(parts[0]), int(parts[1]))
 			chunks[coord] = child
 			child.bake_finished.connect(_on_chunk_bake_finished.bind(coord))
 
 func _world_to_chunk_coord(world_pos: Vector3) -> Vector2i:
-	var col := int(floor((world_pos.x - MAP_MIN.x) / CHUNK_SIZE.x))
-	var row := int(floor((world_pos.z - MAP_MIN.y) / CHUNK_SIZE.y))
+	var col := int(floor((world_pos.x - map_min.x) / chunk_size.x))
+	var row := int(floor((world_pos.z - map_min.y) / chunk_size.y))
 	return Vector2i(col, row)
 
 func rebake_affected_chunks(building_aabb: AABB) -> void:

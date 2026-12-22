@@ -158,6 +158,13 @@ func mark_ramps():
 
 # -----------export-----------------
 
+func _has_tile_above(c: HexCell, level: int) -> bool:
+	for l in range(level + 1, HexCell.LEVELS):
+		if c.has_tile(l):
+			return true
+	return false
+
+
 func export_scene():
 	var root = Node3D.new()
 	root.name = "BuiltMap"
@@ -182,6 +189,15 @@ func export_scene():
 			tile.set_meta("height", level)   # kept so anything reading the old meta still works
 			tile.set_meta("buildable", def.buildable)
 			tile.add_to_group("map_tile", true)   # true = saved in the scene file
+			# navigation is one flat floor: only a level 0 tile with nothing above it is walkable.
+			# Groups come from the TileDef flags (read by chunk_grid_generator.gd).
+			var walkable := level == 0 and not _has_tile_above(c, level)
+			if walkable and def.nav_ground:
+				tile.add_to_group("nav_geometry", true)
+			if walkable and def.nav_road:
+				tile.add_to_group("nav_road", true)
+			if walkable and def.nav_water:
+				tile.add_to_group("nav_water", true)
 			count += 1
 	var packed = PackedScene.new()
 	var err = packed.pack(root)

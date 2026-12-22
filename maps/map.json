@@ -115,7 +115,7 @@
 		"-1,23": {
 			"tiles": {
 				"0": {
-					"rotation": 0,
+					"rotation": 5,
 					"terrain": "grass"
 				}
 			}
@@ -123,8 +123,8 @@
 		"-1,24": {
 			"tiles": {
 				"0": {
-					"rotation": 3,
-					"terrain": "river"
+					"rotation": 0,
+					"terrain": "water"
 				}
 			}
 		},
@@ -2051,7 +2051,7 @@
 		"0,23": {
 			"tiles": {
 				"0": {
-					"rotation": 0,
+					"rotation": 5,
 					"terrain": "grass"
 				}
 			}
@@ -2059,8 +2059,8 @@
 		"0,24": {
 			"tiles": {
 				"0": {
-					"rotation": 3,
-					"terrain": "river"
+					"rotation": 0,
+					"terrain": "water"
 				}
 			}
 		},
@@ -2307,7 +2307,7 @@
 		"1,23": {
 			"tiles": {
 				"0": {
-					"rotation": 0,
+					"rotation": 5,
 					"terrain": "grass"
 				}
 			}
@@ -2315,8 +2315,8 @@
 		"1,24": {
 			"tiles": {
 				"0": {
-					"rotation": 3,
-					"terrain": "river"
+					"rotation": 0,
+					"terrain": "water"
 				}
 			}
 		},
@@ -5051,7 +5051,7 @@
 		"2,23": {
 			"tiles": {
 				"0": {
-					"rotation": 0,
+					"rotation": 5,
 					"terrain": "grass"
 				}
 			}
@@ -6507,7 +6507,7 @@
 		"3,23": {
 			"tiles": {
 				"0": {
-					"rotation": 0,
+					"rotation": 5,
 					"terrain": "grass"
 				}
 			}
@@ -6811,7 +6811,7 @@
 		"4,23": {
 			"tiles": {
 				"0": {
-					"rotation": 0,
+					"rotation": 5,
 					"terrain": "grass"
 				}
 			}
@@ -7071,7 +7071,7 @@
 		"5,23": {
 			"tiles": {
 				"0": {
-					"rotation": 0,
+					"rotation": 5,
 					"terrain": "grass"
 				}
 			}

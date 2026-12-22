@@ -48,7 +48,7 @@ func rebuild() -> void:
 		top[coord] = {
 			"level": level,
 			"y": t.global_position.y,
-			"buildable": bool(t.get_meta("buildable", true))}
+			"buildable": bool(t.get_meta("buildable", true)) and level == 0}   # buildings: level 0 only
 	_built = true
 
 

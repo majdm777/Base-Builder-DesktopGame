@@ -68,6 +68,8 @@ Post=""
 Defenses=""
 Soldier=""
 Infirmaries=""
+nav_water=""
+nav_road=""
 
 [input]
 
