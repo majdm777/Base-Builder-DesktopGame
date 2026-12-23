@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="TileDef" format=3 uid="uid://dt2kaiw5r4rym"]
+
+[ext_resource type="PackedScene" uid="uid://dqquhbcmdvhgx" path="res://Scenes/Map/tiles_scenes/decoration/dec_4.tscn" id="1_0bi81"]
+[ext_resource type="Script" uid="uid://6foxf6mxxwhs" path="res://Scenes/Map/tile_def.gd" id="2_cjm1c"]
+
+[resource]
+script = ExtResource("2_cjm1c")
+id = &"dec_4"
+scene = ExtResource("1_0bi81")
+nav_ground = false
+metadata/_custom_type_script = "uid://6foxf6mxxwhs"

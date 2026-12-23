@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://y0qafo6yfnmk"]
+
+[ext_resource type="ArrayMesh" uid="uid://c7iyknw8agk8a" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/decoration/nature/hills_C.obj" id="1_2tf6t"]
+
+[node name="decoration" type="StaticBody3D" unique_id=62259243 groups=["nav_geometry"]]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+collision_layer = 2
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1364933335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+mesh = ExtResource("1_2tf6t")

@@ -35,10 +35,29 @@
 [ext_resource type="Resource" uid="uid://qa7vfi7p7p0l" path="res://Scenes/Map/tiles_def/river/river_H.tres" id="21_8d0ks"]
 [ext_resource type="Resource" uid="uid://jb0bsdhnckyw" path="res://Scenes/Map/tiles_def/river/river_K.tres" id="22_8kg7c"]
 [ext_resource type="Resource" uid="uid://73vgf61s6evi" path="res://Scenes/Map/tiles_def/river/river_J.tres" id="23_wwdad"]
+[ext_resource type="Resource" uid="uid://d1n2sy51yntfn" path="res://Scenes/Map/tiles_def/Bridge/bridge.tres" id="34_vmvb8"]
+[ext_resource type="Resource" uid="uid://diycalyodhqdp" path="res://Scenes/Map/tiles_def/decoration/decoration.tres" id="35_4i7mf"]
+[ext_resource type="Resource" uid="uid://b1ynuadpox2id" path="res://Scenes/Map/tiles_def/decoration/dec_2.tres" id="36_g4s1x"]
+[ext_resource type="Resource" uid="uid://brrb6iokgd6ll" path="res://Scenes/Map/tiles_def/decoration/dec_3.tres" id="37_pf4ct"]
+[ext_resource type="Resource" uid="uid://dt2kaiw5r4rym" path="res://Scenes/Map/tiles_def/decoration/dec_4.tres" id="38_5w2ad"]
+[ext_resource type="Resource" uid="uid://cvur7dialncp4" path="res://Scenes/Map/tiles_def/decoration/dec_5.tres" id="39_4yprr"]
+[ext_resource type="Resource" uid="uid://g4vnxcgdh03b" path="res://Scenes/Map/tiles_def/decoration/dec_6.tres" id="40_1ofy4"]
+[ext_resource type="Resource" uid="uid://djjls2l27cho3" path="res://Scenes/Map/tiles_def/decoration/dec_7.tres" id="41_a41ck"]
+[ext_resource type="Resource" uid="uid://cwydr7dj2xe2m" path="res://Scenes/Map/tiles_def/decoration/dec_8.tres" id="42_alien"]
+[ext_resource type="Resource" uid="uid://32bxrwauneuc" path="res://Scenes/Map/tiles_def/decoration/dec_9.tres" id="43_8jhw1"]
+[ext_resource type="Resource" uid="uid://dhyli5f8jeyiy" path="res://Scenes/Map/tiles_def/decoration/dec_10.tres" id="44_if4ww"]
+[ext_resource type="Resource" uid="uid://520lbuqpmuni" path="res://Scenes/Map/tiles_def/decoration/dec_11.tres" id="45_brp11"]
+[ext_resource type="Resource" uid="uid://dj8g5ondulc33" path="res://Scenes/Map/tiles_def/decoration/dec_12.tres" id="46_dvobo"]
+[ext_resource type="Resource" uid="uid://c4v0uefc6lmgc" path="res://Scenes/Map/tiles_def/decoration/dec_13.tres" id="47_gvloe"]
+[ext_resource type="Resource" uid="uid://dgb28rd7n8gyq" path="res://Scenes/Map/tiles_def/decoration/dec_14.tres" id="48_m5u2i"]
+[ext_resource type="Resource" uid="uid://bq717yn2ti2ke" path="res://Scenes/Map/tiles_def/decoration/dec_15.tres" id="49_7u8at"]
+[ext_resource type="Resource" uid="uid://chvd32bk237ua" path="res://Scenes/Map/tiles_def/decoration/dec_16.tres" id="50_u85y0"]
+[ext_resource type="Resource" uid="uid://b0chcxr761r37" path="res://Scenes/Map/tiles_def/decoration/dec_17.tres" id="51_uhrmv"]
+[ext_resource type="Resource" uid="uid://ba6hp4gkjtg5e" path="res://Scenes/Map/tiles_def/decoration/dec_18.tres" id="52_v3d5c"]
 
 [node name="hexamap" type="Node3D" unique_id=990319642]
 script = ExtResource("1_a0tk4")
-tiles = Array[ExtResource("2_i5arm")]([ExtResource("3_wc5p8"), ExtResource("6_ealrb"), ExtResource("5_2mu51"), ExtResource("4_jsk3o"), ExtResource("5_i0g27"), ExtResource("8_vmvb8"), ExtResource("9_4i7mf"), ExtResource("10_3s0n5"), ExtResource("11_qpkl4"), ExtResource("12_g4s1x"), ExtResource("13_pf4ct"), ExtResource("14_5w2ad"), ExtResource("15_8p5mg"), ExtResource("16_dsgk7"), ExtResource("17_72tv7"), ExtResource("18_x6a8j"), ExtResource("19_s7uix"), ExtResource("20_4hyfj"), ExtResource("21_8d0ks"), ExtResource("22_8kg7c"), ExtResource("23_wwdad"), ExtResource("5_wc5p8"), ExtResource("6_tcnuu"), ExtResource("7_tuemg"), ExtResource("8_i0g27"), ExtResource("9_ealrb"), ExtResource("10_jsnrv"), ExtResource("11_lggff"), ExtResource("12_s0gvp"), ExtResource("13_vxd74"), ExtResource("14_dhlwf")])
+tiles = Array[ExtResource("2_i5arm")]([ExtResource("3_wc5p8"), ExtResource("6_ealrb"), ExtResource("5_2mu51"), ExtResource("4_jsk3o"), ExtResource("5_i0g27"), ExtResource("8_vmvb8"), ExtResource("9_4i7mf"), ExtResource("10_3s0n5"), ExtResource("11_qpkl4"), ExtResource("12_g4s1x"), ExtResource("13_pf4ct"), ExtResource("14_5w2ad"), ExtResource("15_8p5mg"), ExtResource("16_dsgk7"), ExtResource("17_72tv7"), ExtResource("18_x6a8j"), ExtResource("19_s7uix"), ExtResource("20_4hyfj"), ExtResource("21_8d0ks"), ExtResource("22_8kg7c"), ExtResource("23_wwdad"), ExtResource("5_wc5p8"), ExtResource("6_tcnuu"), ExtResource("7_tuemg"), ExtResource("8_i0g27"), ExtResource("9_ealrb"), ExtResource("10_jsnrv"), ExtResource("11_lggff"), ExtResource("12_s0gvp"), ExtResource("13_vxd74"), ExtResource("14_dhlwf"), ExtResource("34_vmvb8"), ExtResource("35_4i7mf"), ExtResource("36_g4s1x"), ExtResource("37_pf4ct"), ExtResource("38_5w2ad"), ExtResource("39_4yprr"), ExtResource("40_1ofy4"), ExtResource("41_a41ck"), ExtResource("42_alien"), ExtResource("43_8jhw1"), ExtResource("44_if4ww"), ExtResource("45_brp11"), ExtResource("46_dvobo"), ExtResource("47_gvloe"), ExtResource("48_m5u2i"), ExtResource("49_7u8at"), ExtResource("50_u85y0"), ExtResource("51_uhrmv"), ExtResource("52_v3d5c")])
 
 [node name="Node3D" type="Node3D" parent="." unique_id=626517826]
 script = ExtResource("3_a0tk4")

@@ -6821,6 +6821,10 @@
 				"0": {
 					"rotation": 0,
 					"terrain": "river_F"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "bridge"
 				}
 			}
 		},

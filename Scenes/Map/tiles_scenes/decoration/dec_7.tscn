@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dgxr7xt608qef"]
+
+[ext_resource type="ArrayMesh" uid="uid://ccrm87pa2m8n0" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/decoration/nature/mountain_B.obj" id="1_c5i5d"]
+
+[node name="decoration" type="StaticBody3D" unique_id=62259243 groups=["nav_geometry"]]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+collision_layer = 2
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1364933335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+mesh = ExtResource("1_c5i5d")
