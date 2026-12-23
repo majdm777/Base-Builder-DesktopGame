@@ -8,7 +8,7 @@ var Gold : int = 0
 var Food : int =100
 
 var resources = {
-	"wood":100,
+	"wood":0,
 	"stone":100,
 	"iron":0,
 	"food":100,

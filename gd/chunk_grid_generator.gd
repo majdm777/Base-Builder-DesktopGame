@@ -5,34 +5,30 @@ extends EditorScript
 # while the scene that holds the "Navigation" node AND the instanced map_built.tscn
 # is the open scene. Re-run it every time the map is re-exported (B in the editor).
 #
-# For every chunk it makes up to three regions, each on its own navigation layer:
-#   ground (layer bit 1)  baked from group "nav_geometry"  (tiles with nav_ground + rocks, trees, buildings)
-#   road   (layer bit 2)  baked from group "nav_road"      (tiles with nav_road)
-#   water  (layer bit 4)  baked from group "nav_water"     (tiles with nav_water)
+# Navigation is one flat floor (level 0). For every chunk it makes up to three
+# regions, each on its own navigation layer:
+#   ground (layer bit 1)  baked from group "nav_geometry"  (level 0 tiles with nav_ground + rocks, trees, buildings)
+#   road   (layer bit 2)  baked from group "nav_road"      (level 0 tiles with nav_road)
+#   water  (layer bit 4)  baked from group "nav_water"     (level 0 tiles with nav_water)
+#
+# The navmesh itself uses Godot's defaults (cell size, agent radius/height, max climb, max slope).
 
 # ---- chunk layout ----
 const CHUNK_SIZE := Vector2(100.0, 100.0)  # chunk width/depth (edge chunks may be smaller)
 const HEX_RADIUS := 11.6                   # a bit more than the hex radius (11.547)
 const BAKE_BORDER := 1.0                   # overlap between neighbouring chunks
-const BORDER_SIZE := 2.0                   # navmesh border_size, same as before
+const BORDER_SIZE := 2.0                   # keeps chunk edges lined up (same as the original flat-map generator)
 const CHUNK_Y := 0.0                       # world Y of the chunk nodes
-const BAKE_Y_MIN := -2.0                   # local Y where the bake volume starts (just below level 0)
-const BAKE_HEIGHT := 12.0                  # level 0 only (floor at 0) plus room for buildings and trees
-
-# ---- navmesh settings shared by every kind ----
-const CELL_SIZE := 0.25                    # must match the project's navigation cell size (default 0.25)
-const CELL_HEIGHT := 0.25
-const MAX_CLIMB := 1.0                     # far below one level (10), so only ramps change level
-const MAX_SLOPE := 40.0                    # degrees: allows ramps, not the sides of raised tiles
+const BAKE_Y_MIN := -2.0                   # local Y where the bake volume starts (just below the floor)
+const BAKE_HEIGHT := 12.0                  # local Y extent of the bake volume (raise if buildings/trees are taller)
 
 # ---- one entry per kind of mover ----
-# radius/height for road and water are placeholders until carts and ships exist
 const KINDS := [
-	{"name": "ground", "group": "nav_geometry", "bit": 1, "radius": 0.5, "height": 2.2,
-	 "parsed": NavigationMesh.PARSED_GEOMETRY_BOTH},
-	{"name": "road", "group": "nav_road", "bit": 2, "radius": 1.0, "height": 2.2,
+	{"name": "ground", "group": "nav_geometry", "bit": 1,
+	 "parsed": NavigationMesh.PARSED_GEOMETRY_STATIC_COLLIDERS},
+	{"name": "road", "group": "nav_road", "bit": 2,
 	 "parsed": NavigationMesh.PARSED_GEOMETRY_MESH_INSTANCES},
-	{"name": "water", "group": "nav_water", "bit": 4, "radius": 2.0, "height": 2.2,
+	{"name": "water", "group": "nav_water", "bit": 4,
 	 "parsed": NavigationMesh.PARSED_GEOMETRY_MESH_INSTANCES},
 ]
 
@@ -67,10 +63,10 @@ func _run() -> void:
 		lo.y = minf(lo.y, p.z)
 		hi.x = maxf(hi.x, p.x)
 		hi.y = maxf(hi.y, p.z)
-		# a parent in "nav_geometry" would pull every tile into the ground bake, water included
+		# a parent in "nav_geometry" would pull every tile into the ground bake, water and raised tiles included
 		if not warned and not t.is_in_group("nav_geometry") and _ancestor_in_group(t, "nav_geometry"):
 			warned = true
-			push_warning("A parent of the map tiles is in group 'nav_geometry', so tiles without nav_ground (water...) will still be baked as ground. Take that parent out of the group.")
+			push_warning("A parent of the map tiles is in group 'nav_geometry', so tiles that should not be walkable will still be baked. Take that parent out of the group.")
 	lo -= Vector2(HEX_RADIUS, HEX_RADIUS)
 	hi += Vector2(HEX_RADIUS, HEX_RADIUS)
 	var map_size := hi - lo
@@ -118,13 +114,9 @@ func _make_region(scene_root: Node, nav_parent: Node, kind: Dictionary, col: int
 	region.owner = scene_root
 	region.position = Vector3(x, CHUNK_Y, z)
 
+	# NavigationMesh.new() already has Godot's default cell size, agent radius,
+	# agent height, max climb and max slope, so none of them are set here.
 	var navmesh := NavigationMesh.new()
-	navmesh.cell_size = CELL_SIZE
-	navmesh.cell_height = CELL_HEIGHT
-	navmesh.agent_height = kind["height"]
-	navmesh.agent_radius = kind["radius"]
-	navmesh.agent_max_climb = MAX_CLIMB
-	navmesh.agent_max_slope = MAX_SLOPE
 	navmesh.border_size = BORDER_SIZE
 	navmesh.geometry_parsed_geometry_type = kind["parsed"]
 	navmesh.geometry_source_geometry_mode = NavigationMesh.SOURCE_GEOMETRY_GROUPS_WITH_CHILDREN
