@@ -7,5 +7,6 @@
 script = ExtResource("1_xv1tf")
 id = &"coast_D"
 scene = ExtResource("1_48d6s")
+buildable = false
 nav_ground = false
 metadata/_custom_type_script = "uid://6foxf6mxxwhs"

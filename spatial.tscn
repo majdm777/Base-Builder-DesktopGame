@@ -691,7 +691,7 @@ region = Rect2(256, 672, 32, 32)
 transform = Transform3D(0.999999, 0.0014775974, 0.0002730232, -0.0014774898, 0.999999, -0.00039396278, -0.00027360502, 0.00039355893, 1, 0, 0, 0)
 script = ExtResource("1_pij2x")
 
-[node name="BuiltMap" parent="." unique_id=872427007 instance=ExtResource("2_o3i8t")]
+[node name="BuiltMap" parent="." unique_id=105014619 instance=ExtResource("2_o3i8t")]
 
 [node name="CameraRig" type="Node3D" parent="." unique_id=2075760420]
 script = ExtResource("1_3m5f8")
@@ -2164,6 +2164,10 @@ text = "enemy
 layout_mode = 2
 text = "Soldier"
 
+[node name="WaterMill" type="Button" parent="GameUI/UI/BuildingMenu/TabContainer/test" unique_id=1675059021]
+layout_mode = 2
+text = "Soldier"
+
 [node name="Defense" type="HBoxContainer" parent="GameUI/UI/BuildingMenu/TabContainer" unique_id=1888281998]
 visible = false
 layout_mode = 2
@@ -2351,6 +2355,7 @@ offset_bottom = 40.0
 [connection signal="button_down" from="GameUI/UI/BuildingMenu/TabContainer/Walls/Stone_Corner_Wide" to="GameUI/UI/BuildingMenu" method="_on_stone_corner_wide_button_down"]
 [connection signal="button_down" from="GameUI/UI/BuildingMenu/TabContainer/test/enemy" to="GameUI/UI/BuildingMenu" method="_on_enemy_button_down"]
 [connection signal="button_down" from="GameUI/UI/BuildingMenu/TabContainer/test/Soldier" to="GameUI/UI/BuildingMenu" method="_on_soldier_button_down"]
+[connection signal="button_down" from="GameUI/UI/BuildingMenu/TabContainer/test/WaterMill" to="GameUI/UI/BuildingMenu" method="_on_water_mill_button_down"]
 [connection signal="button_down" from="GameUI/UI/BuildingMenu/TabContainer/Defense/WatchTower" to="GameUI/UI/BuildingMenu" method="_on_watch_tower_button_down"]
 [connection signal="button_down" from="GameUI/UI/BuildingMenu/TabContainer/Defense/CatapultTower" to="GameUI/UI/BuildingMenu" method="_on_catapult_tower_button_down"]
 [connection signal="button_down" from="GameUI/UI/BuildingMenu/TabContainer/Defense/NormalPost" to="GameUI/UI/BuildingMenu" method="_on_normal_post_button_down"]

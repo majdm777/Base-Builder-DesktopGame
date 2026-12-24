@@ -7,5 +7,7 @@
 script = ExtResource("1_vvook")
 id = &"road"
 scene = ExtResource("1_11ch7")
+buildable = false
+tags = Array[StringName]([&"road"])
 nav_road = true
 metadata/_custom_type_script = "uid://6foxf6mxxwhs"

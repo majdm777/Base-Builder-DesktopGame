@@ -7,6 +7,8 @@
 script = ExtResource("2_yphfl")
 id = &"river_B"
 scene = ExtResource("1_ifaqj")
+buildable = false
+tags = Array[StringName]([&"river"])
 nav_ground = false
 nav_water = true
 metadata/_custom_type_script = "uid://6foxf6mxxwhs"

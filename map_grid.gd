@@ -48,7 +48,8 @@ func rebuild() -> void:
 		top[coord] = {
 			"level": level,
 			"y": t.global_position.y,
-			"buildable": bool(t.get_meta("buildable", true)) and level == 0}   # buildings: level 0 only
+			"buildable": bool(t.get_meta("buildable", true)) and level == 0,   # buildings: level 0 only
+			"tags": t.get_meta("tags", [])}
 	_built = true
 
 
@@ -98,6 +99,55 @@ func check_footprint(shape_node: CollisionShape3D) -> Dictionary:
 	if centre != null:
 		return {"ok": ok, "y": centre["y"], "has_y": true}
 	return {"ok": ok, "y": highest_y, "has_y": found}
+
+
+# ---------- tile requirements (building must be next to a road, river...) ----------
+
+const DIRS := [Vector2i(1, 0), Vector2i(1, -1), Vector2i(0, -1),
+			   Vector2i(-1, 0), Vector2i(-1, 1), Vector2i(0, 1)]
+
+
+func hex_has_tag(coord: Vector2i, tag: String) -> bool:
+	var info = top.get(coord)
+	return info != null and tag in info["tags"]
+
+
+# With a marker: the hex under the marker must have the tag (the marker turns with the building).
+# Without one: a hex touching the footprint must have the tag.
+func check_requirement(shape_node: CollisionShape3D, tag: String, marker: Node3D = null) -> bool:
+	if not has_map():
+		return true
+	if marker != null:
+		return hex_has_tag(world_to_hex(marker.global_position), tag)
+	var footprint := _footprint_hexes(shape_node)
+	for coord in footprint:
+		for dir in DIRS:
+			var n: Vector2i = coord + dir
+			if not footprint.has(n) and hex_has_tag(n, tag):
+				return true
+	return false
+
+
+# every hex under the building's collision shape, as a set
+func _footprint_hexes(shape_node: CollisionShape3D) -> Dictionary:
+	var result := {}
+	if shape_node == null or shape_node.shape == null:
+		return result
+	var local_aabb := shape_node.shape.get_debug_mesh().get_aabb()
+	var xf := shape_node.global_transform
+	var scale := xf.basis.get_scale()
+	var nx := maxi(1, ceili(local_aabb.size.x * scale.x / SAMPLE_STEP))
+	var nz := maxi(1, ceili(local_aabb.size.z * scale.z / SAMPLE_STEP))
+	var cy := local_aabb.position.y + local_aabb.size.y * 0.5
+	var x0 := local_aabb.position.x + EDGE_INSET
+	var z0 := local_aabb.position.z + EDGE_INSET
+	var w := maxf(local_aabb.size.x - EDGE_INSET * 2.0, 0.0)
+	var d := maxf(local_aabb.size.z - EDGE_INSET * 2.0, 0.0)
+	for i in nx + 1:
+		for j in nz + 1:
+			var lp := Vector3(x0 + w * float(i) / nx, cy, z0 + d * float(j) / nz)
+			result[world_to_hex(xf * lp)] = true
+	return result
 
 
 # ---------- hex math (same as HexMap, offset taken from the exported tiles) ----------

@@ -3,6 +3,7 @@ extends StaticBody3D
 signal building_spawned
 
 @export var Max_Health :float = 100.0
+@export_enum("none", "road", "water", "river") var required_tile : String = "none"
 var Health : float
 
 @export var WoodCost : int
@@ -119,3 +120,9 @@ func demolish() -> void:
 func _get_SpawnPoint() -> Vector3:
 	var sp = get_node_or_null("SpawnPoint")
 	return sp.global_position if sp else global_position
+
+func requirement_met() -> bool:
+	if required_tile == "none":
+		return true
+	var shape := get_node("CollisionShape3D") as CollisionShape3D
+	return MapGrid.check_requirement(shape, required_tile, get_node_or_null("RequirementMarker"))

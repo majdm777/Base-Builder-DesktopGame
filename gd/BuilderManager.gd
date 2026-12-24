@@ -34,6 +34,7 @@ var Barracks : PackedScene = ResourceLoader.load("res://Scenes/Defense/Barracks.
 
 var AbleToBuild : bool = true
 var GroundOk : bool = true
+var RequirementOk : bool = true
 var currentSpawnable : StaticBody3D
 
 var _blocked_mat : StandardMaterial3D
@@ -99,8 +100,9 @@ func _handle_building_state() -> void:
 			GroundOk = fp["ok"]
 			if fp["has_y"]:
 				currentSpawnable.position.y = fp["y"]
+		RequirementOk = currentSpawnable.requirement_met()
 
-	var can_place : bool = AbleToBuild and GroundOk and Can_Afford(currentSpawnable) and GameManager.AvlPopulation >= currentSpawnable.PopulationCost
+	var can_place : bool = AbleToBuild and Can_Afford(currentSpawnable) and GameManager.AvlPopulation >= currentSpawnable.PopulationCost and RequirementOk and GroundOk
 	var over_ui := _mouse_over_ui()
 
 	# red + forbidden cursor whenever a click would do nothing (normal look over the UI)
@@ -279,6 +281,8 @@ func SpawnMediumHouse():
 # Food
 func SpawnMill():
 	SpawnObj(Mill)
+func SpawnWaterMill():
+	SpawnObj(Packed_Scene.WaterMill)
 func SpawnFarm():
 	SpawnObj(Farm)
 func SpawnTreePlantation():

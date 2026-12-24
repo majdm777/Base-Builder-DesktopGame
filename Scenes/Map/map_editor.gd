@@ -188,6 +188,10 @@ func export_scene():
 			tile.set_meta("level", level)
 			tile.set_meta("height", level)   # kept so anything reading the old meta still works
 			tile.set_meta("buildable", def.buildable)
+			var tag_list := []
+			for tg in def.tags:
+				tag_list.append(String(tg))
+			tile.set_meta("tags", tag_list)
 			tile.add_to_group("map_tile", true)   # true = saved in the scene file
 			# navigation is one flat floor: only a level 0 tile with nothing above it is walkable.
 			# Groups come from the TileDef flags (read by chunk_grid_generator.gd).

@@ -8,4 +8,5 @@ script = ExtResource("2_pa0rr")
 id = &"ramp_B"
 scene = ExtResource("1_sxbnl")
 is_ramp = true
+buildable = false
 metadata/_custom_type_script = "uid://6foxf6mxxwhs"
