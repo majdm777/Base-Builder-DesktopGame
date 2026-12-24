@@ -9,6 +9,6 @@ var PriorityPost : PackedScene = ResourceLoader.load("res://Scenes/Defense/Prior
 var RangePost : PackedScene = ResourceLoader.load("res://Scenes/Defense/RangePost.tscn")
 var CatapultTower :PackedScene = ResourceLoader.load("res://Scenes/Defense/CatapultTower.tscn")
 var Hospital:PackedScene = ResourceLoader.load("res://Scenes/Community/hospital.tscn")
-
+var WaterMill :PackedScene = ResourceLoader.load("res://Scenes/Farms/watermill.tscn")
 func _ready():
 	pass

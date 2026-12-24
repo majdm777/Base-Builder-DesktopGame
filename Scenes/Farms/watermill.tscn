@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://b0xku1dmwaped"]
+
+[ext_resource type="Script" uid="uid://d3i12d678qttt" path="res://gd/BuildingObject.gd" id="1_xuy2i"]
+[ext_resource type="ArrayMesh" uid="uid://c17nin471jx7c" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/buildings/blue/building_watermill_blue.obj" id="2_1gotj"]
+[ext_resource type="ArrayMesh" uid="uid://db6v6u7abaa5w" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/buildings/blue/building_watermill_blue_building_watermill_wheel_blue.obj" id="3_cuing"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xuy2i"]
+size = Vector3(1, 1.1841431, 0.24761963)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a22a6"]
+size = Vector3(0.96549743, 0.99420166, 0.95517623)
+
+[node name="WaterMill" type="StaticBody3D" unique_id=1117096852 groups=["building", "nav_geometry"]]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+script = ExtResource("1_xuy2i")
+required_tile = "river"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=499178759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5895654, 0.67792934)
+shape = SubResource("BoxShape3D_xuy2i")
+
+[node name="Area" type="Area3D" parent="." unique_id=858567284]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area" unique_id=1642391148]
+transform = Transform3D(1.6549168, 0, 0, 0, 1, 0, 0, 0, -1.7070073, -0.002734542, 0.5020447, 0.26402506)
+shape = SubResource("BoxShape3D_a22a6")
+
+[node name="SpawnPoint" type="Marker3D" parent="." unique_id=756237619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24274786, 0, 0.8856325)
+
+[node name="MainBuilding" type="Node3D" parent="." unique_id=1664620385]
+
+[node name="WaterMill" type="MeshInstance3D" parent="MainBuilding" unique_id=417186373]
+mesh = ExtResource("2_1gotj")
+skeleton = NodePath("../..")
+
+[node name="wheel" type="MeshInstance3D" parent="MainBuilding/WaterMill" unique_id=1095144992]
+mesh = ExtResource("3_cuing")
+skeleton = NodePath("../../..")
+
+[node name="RequirementMarker" type="Marker3D" parent="." unique_id=1276319553]

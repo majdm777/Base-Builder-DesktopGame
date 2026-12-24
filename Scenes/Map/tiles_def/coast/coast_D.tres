@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="TileDef" format=3 uid="uid://3c7d84lpqmqr"]
+
+[ext_resource type="PackedScene" uid="uid://dmlxg7ugo15nr" path="res://Scenes/Map/tiles_scenes/coast/coast_D.tscn" id="1_48d6s"]
+[ext_resource type="Script" uid="uid://6foxf6mxxwhs" path="res://Scenes/Map/tile_def.gd" id="1_xv1tf"]
+
+[resource]
+script = ExtResource("1_xv1tf")
+id = &"coast_D"
+scene = ExtResource("1_48d6s")
+buildable = false
+nav_ground = false
+metadata/_custom_type_script = "uid://6foxf6mxxwhs"

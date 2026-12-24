@@ -3,15 +3,17 @@ extends Node3D
 @export var move_speed := 100.0
 @export var edge_size := 20.0      # width of the scroll zone in pixels
 
-@export var min_x := -200.0
-@export var max_x := 200.0
-@export var min_z := -200.0
-@export var max_z := 200.0
+@export var min_x := -500.0
+@export var max_x := 500.0
+@export var min_z := -500.0
+@export var max_z := 500.0
 
 @export var min_zoom := 25
-@export var max_zoom := 200
+@export var max_zoom := 1000
 
 @export var focus_zoom := 65.0
+
+
 var _focus_tween : Tween
 
 func _ready() -> void:

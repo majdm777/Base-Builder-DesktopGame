@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dim1x7786uqwh"]
+
+[ext_resource type="ArrayMesh" uid="uid://cg88edt6cul1f" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/decoration/nature/trees_A_large.obj" id="1_0nxww"]
+
+[node name="decoration" type="StaticBody3D" unique_id=62259243 groups=["nav_geometry"]]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+collision_layer = 2
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1364933335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+mesh = ExtResource("1_0nxww")

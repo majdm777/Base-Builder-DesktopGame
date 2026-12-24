@@ -29,6 +29,7 @@ WorldTime="*uid://bwuwa1m4stn4o"
 AttackManager="*uid://cf8e2ayui81oy"
 Notification="*uid://cemqp0l4pfsmf"
 Packed_Scene="*uid://4pn2begf6te8"
+MapGrid="*uid://63jog255tda7"
 
 [display]
 
@@ -42,6 +43,10 @@ folder_colors={
 "res://Scenes/": "yellow",
 "res://gd/": "gray"
 }
+
+[filesystem]
+
+import/blender/enabled=false
 
 [global_group]
 
@@ -63,6 +68,8 @@ Post=""
 Defenses=""
 Soldier=""
 Infirmaries=""
+nav_water=""
+nav_road=""
 
 [input]
 

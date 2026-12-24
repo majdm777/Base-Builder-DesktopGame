@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dke1lhw7i4yh6"]
+
+[ext_resource type="ArrayMesh" uid="uid://dkahlodxhkkqi" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/tiles/base/hex_grass.obj" id="1_g75va"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6p7nx"]
+size = Vector3(1.9992123, 1.0074887, 2.3033035)
+
+[node name="grass" type="StaticBody3D" unique_id=62259243 groups=["nav_geometry"]]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
+collision_layer = 2
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1364933335]
+mesh = ExtResource("1_g75va")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1393896132]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0024690628, -0.49065644, -0.00048744678)
+shape = SubResource("BoxShape3D_6p7nx")
+debug_color = Color(0.021936273, 0, 0.70196074, 0.41960785)

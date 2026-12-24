@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://plnpoce7h5by"
+path="res://.godot/imported/ship_green_full.obj-a64472094e9fa452a076542f486b326e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/ship_green_full.obj-a64472094e9fa452a076542f486b326e.mesh"]
+
+source_file="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/units/green/ship_green_full.obj"
+dest_files=["res://.godot/imported/ship_green_full.obj-a64472094e9fa452a076542f486b326e.mesh", "res://.godot/imported/ship_green_full.obj-a64472094e9fa452a076542f486b326e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

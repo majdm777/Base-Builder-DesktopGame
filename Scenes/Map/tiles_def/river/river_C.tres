@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="TileDef" format=3 uid="uid://1kavwwsq1xmo"]
+
+[ext_resource type="PackedScene" uid="uid://bwkgwnxlund61" path="res://Scenes/Map/tiles_scenes/river/river_C.tscn" id="1_gdnv8"]
+[ext_resource type="Script" uid="uid://6foxf6mxxwhs" path="res://Scenes/Map/tile_def.gd" id="2_gk35x"]
+
+[resource]
+script = ExtResource("2_gk35x")
+id = &"river_C"
+scene = ExtResource("1_gdnv8")
+buildable = false
+nav_ground = false
+nav_water = true
+metadata/_custom_type_script = "uid://6foxf6mxxwhs"

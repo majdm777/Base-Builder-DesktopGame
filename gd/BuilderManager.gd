@@ -33,7 +33,12 @@ var Barracks : PackedScene = ResourceLoader.load("res://Scenes/Defense/Barracks.
 
 
 var AbleToBuild : bool = true
+var GroundOk : bool = true
+var RequirementOk : bool = true
 var currentSpawnable : StaticBody3D
+
+var _blocked_mat : StandardMaterial3D
+var _is_blocked : bool = false
 
 # --- Map reference (lazy, resolved on first use since this runs as an autoload) ---
 var map_root : Node
@@ -56,6 +61,10 @@ func _building_world_aabb(building: StaticBody3D) -> AABB:
 
 
 func _process(delta: float) -> void:
+	
+	if GameManager.Current_State != GameManager.State.building and _is_blocked:
+		_clear_blocked_look()
+
 	if GameManager.Current_State == GameManager.State.building:
 		_handle_building_state()
 
@@ -83,11 +92,27 @@ func _handle_building_state() -> void:
 			round(cursor_pos.z)
 		)
 		currentSpawnable.ActiveBuildableObject = true
-	if AbleToBuild and Can_Afford(currentSpawnable) and GameManager.AvlPopulation >= currentSpawnable.PopulationCost:
-		if Input.is_action_just_pressed("LeftMouseDown") and not _mouse_over_ui():
-			_place_building()
+
+		GroundOk = true
+		if MapGrid.has_map():
+			var shape := currentSpawnable.get_node("CollisionShape3D") as CollisionShape3D
+			var fp := MapGrid.check_footprint(shape)
+			GroundOk = fp["ok"]
+			if fp["has_y"]:
+				currentSpawnable.position.y = fp["y"]
+		RequirementOk = currentSpawnable.requirement_met()
+
+	var can_place : bool = AbleToBuild and Can_Afford(currentSpawnable) and GameManager.AvlPopulation >= currentSpawnable.PopulationCost and RequirementOk and GroundOk
+	var over_ui := _mouse_over_ui()
+
+	# red + forbidden cursor whenever a click would do nothing (normal look over the UI)
+	_set_blocked_look(not can_place and not over_ui)
+
+	if can_place and Input.is_action_just_pressed("LeftMouseDown") and not over_ui:
+		_place_building()
 
 	if Input.is_action_just_pressed("RightMouseDown"):
+		_clear_blocked_look()
 		currentSpawnable.queue_free()
 		currentSpawnable = null
 		GameManager.Current_State = GameManager.State.play
@@ -256,6 +281,8 @@ func SpawnMediumHouse():
 # Food
 func SpawnMill():
 	SpawnObj(Mill)
+func SpawnWaterMill():
+	SpawnObj(Packed_Scene.WaterMill)
 func SpawnFarm():
 	SpawnObj(Farm)
 func SpawnTreePlantation():
@@ -311,6 +338,7 @@ func SpawnCatapultTower():
 	SpawnObj(Packed_Scene.CatapultTower)
 
 func SpawnObj(obj: PackedScene):
+	_clear_blocked_look()
 	if currentSpawnable:
 		currentSpawnable.queue_free()
 
@@ -342,3 +370,36 @@ func count_by_name() -> Dictionary:
 		if b is BuildingObject and b.spawned:
 			counts[b.display_name] = counts.get(b.display_name, 0) + 1
 	return counts
+
+
+func _get_blocked_mat() -> StandardMaterial3D:
+	if _blocked_mat == null:
+		_blocked_mat = StandardMaterial3D.new()
+		_blocked_mat.albedo_color = Color(1, 0, 0, 0.45)
+		_blocked_mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		_blocked_mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	return _blocked_mat
+
+
+func _apply_overlay(root: Node, mat: Material) -> void:
+	for mi in root.find_children("*", "MeshInstance3D", true, false):
+		mi.material_overlay = mat
+		
+# blocked = red overlay on the preview + forbidden cursor; not blocked = normal look
+func _set_blocked_look(blocked: bool) -> void:
+	if blocked == _is_blocked:
+		return
+	_is_blocked = blocked
+	Input.set_default_cursor_shape(Input.CURSOR_FORBIDDEN if blocked else Input.CURSOR_ARROW)
+	if is_instance_valid(currentSpawnable):
+		_apply_overlay(currentSpawnable, _get_blocked_mat() if blocked else null)
+
+
+# back to the normal look (used when the preview goes away)
+func _clear_blocked_look() -> void:
+	if not _is_blocked:
+		return
+	_is_blocked = false
+	Input.set_default_cursor_shape(Input.CURSOR_ARROW)
+	if is_instance_valid(currentSpawnable):
+		_apply_overlay(currentSpawnable, null)

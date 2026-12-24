@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://dee1cmocvu6gr"]
 
-[ext_resource type="ArrayMesh" uid="uid://dgamxtuklxuo6" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/buildings/neutral/building_dirt.obj" id="1_01kia"]
+[ext_resource type="ArrayMesh" uid="uid://bf6oplcvv20hj" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/buildings/neutral/building_dirt.obj" id="1_01kia"]
 [ext_resource type="Script" uid="uid://c4hlq6ej8tpkc" path="res://gd/BuildingFarm.gd" id="1_u438h"]
 [ext_resource type="PackedScene" uid="uid://dhekhlkfg165u" path="res://Scenes/Actors/FarmWorker.tscn" id="2_6vc4g"]
-[ext_resource type="ArrayMesh" uid="uid://ic4ah5f7j0x3" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/buildings/neutral/building_grain.obj" id="2_mt2ul"]
+[ext_resource type="ArrayMesh" uid="uid://csajw1rrsfc1e" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/buildings/neutral/building_grain.obj" id="2_mt2ul"]
 [ext_resource type="Script" uid="uid://dxp0ongvenqjr" path="res://gd/Plot.gd" id="3_6vc4g"]
-[ext_resource type="ArrayMesh" uid="uid://cyy5fjs34xljm" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/buildings/blue/building_tower_A_blue_building_tower_A_top_blue.obj" id="3_u438h"]
-[ext_resource type="ArrayMesh" uid="uid://dmksiovbt8gmo" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/decoration/props/bucket_water.obj" id="4_6vc4g"]
-[ext_resource type="ArrayMesh" uid="uid://btnitymnree0a" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/decoration/props/bucket_empty.obj" id="5_ymg0n"]
+[ext_resource type="ArrayMesh" uid="uid://dvlyd5rmlekf6" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/buildings/blue/building_tower_A_blue_building_tower_A_top_blue.obj" id="3_u438h"]
+[ext_resource type="ArrayMesh" uid="uid://72raxdv761x8" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/decoration/props/bucket_water.obj" id="4_6vc4g"]
+[ext_resource type="ArrayMesh" uid="uid://bni7qqiw1hb8q" path="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/decoration/props/bucket_empty.obj" id="5_ymg0n"]
 [ext_resource type="ArrayMesh" uid="uid://i028tog4tbi0" path="res://Assets/KayKit_Dungeon_Pack/Assets/obj/wall_doorway_scaffold_door.obj" id="9_l7fs5"]
 [ext_resource type="ArrayMesh" uid="uid://cqd1cocni33uw" path="res://Assets/KayKit_Dungeon_Pack/Assets/obj/chair.obj" id="10_4deg8"]
 

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dtyef0hcgrpl0"
+path="res://.godot/imported/catapult_green_full_catapult_axle_rear_green_full.obj-de912873efa3abbf3bf620cb43a245bf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/catapult_green_full_catapult_axle_rear_green_full.obj-de912873efa3abbf3bf620cb43a245bf.mesh"]
+
+source_file="res://Assets/KayKit_Medieval_Hexagon_Pack/Assets/obj/units/green/catapult_green_full_catapult_axle_rear_green_full.obj"
+dest_files=["res://.godot/imported/catapult_green_full_catapult_axle_rear_green_full.obj-de912873efa3abbf3bf620cb43a245bf.mesh", "res://.godot/imported/catapult_green_full_catapult_axle_rear_green_full.obj-de912873efa3abbf3bf620cb43a245bf.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

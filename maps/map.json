@@ -1,386 +1,8999 @@
 {
-	"0,0": {
-		"height": 1,
-		"terrain": "grass"
+	"cells": {
+		"-1,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_7"
+				}
+			}
+		},
+		"-1,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,23": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,26": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "river_J"
+				}
+			}
+		},
+		"-1,27": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"-1,28": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "river_C"
+				}
+			}
+		},
+		"-1,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 5,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-1,3": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_7"
+				}
+			}
+		},
+		"-1,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"-1,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_7"
+				}
+			}
+		},
+		"-1,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-1,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-1,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-1,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-10,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_6"
+				}
+			}
+		},
+		"-10,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_6"
+				}
+			}
+		},
+		"-10,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_6"
+				}
+			}
+		},
+		"-10,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_6"
+				}
+			}
+		},
+		"-10,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_6"
+				}
+			}
+		},
+		"-10,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-10,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-10,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-10,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"-10,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-10,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-10,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-11,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_6"
+				}
+			}
+		},
+		"-11,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_6"
+				}
+			}
+		},
+		"-11,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_5"
+				}
+			}
+		},
+		"-11,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_5"
+				}
+			}
+		},
+		"-11,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-11,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-11,28": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-11,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-11,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-11,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-12,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_5"
+				}
+			}
+		},
+		"-12,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_4"
+				}
+			}
+		},
+		"-12,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_5"
+				}
+			}
+		},
+		"-12,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_5"
+				}
+			}
+		},
+		"-12,28": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-12,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-12,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-12,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_10"
+				}
+			}
+		},
+		"-13,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_4"
+				}
+			}
+		},
+		"-13,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_4"
+				}
+			}
+		},
+		"-13,28": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_4"
+				}
+			}
+		},
+		"-13,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_10"
+				}
+			}
+		},
+		"-13,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_10"
+				}
+			}
+		},
+		"-13,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_10"
+				}
+			}
+		},
+		"-14,28": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_4"
+				}
+			}
+		},
+		"-14,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_4"
+				}
+			}
+		},
+		"-14,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 1,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_4"
+				}
+			}
+		},
+		"-14,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_10"
+				}
+			}
+		},
+		"-15,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 1,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_4"
+				}
+			}
+		},
+		"-15,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 1,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_4"
+				}
+			}
+		},
+		"-2,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-2,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,26": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river_C"
+				}
+			}
+		},
+		"-2,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 5,
+					"terrain": "dec_18"
+				}
+			}
+		},
+		"-2,28": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 5,
+					"terrain": "dec_14"
+				}
+			}
+		},
+		"-2,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 5,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-2,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"-2,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-2,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_7"
+				}
+			}
+		},
+		"-2,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_7"
+				}
+			}
+		},
+		"-2,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 3,
+					"terrain": "dec_9"
+				}
+			}
+		},
+		"-2,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-2,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-2,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-3,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-3,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-3,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-3,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,27": {
+			"tiles": {
+				"0": {
+					"rotation": 4,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"-3,28": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 5,
+					"terrain": "dec_16"
+				}
+			}
+		},
+		"-3,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 5,
+					"terrain": "dec_16"
+				}
+			}
+		},
+		"-3,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"-3,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-3,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_9"
+				}
+			}
+		},
+		"-3,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_9"
+				}
+			}
+		},
+		"-3,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 3,
+					"terrain": "dec_9"
+				}
+			}
+		},
+		"-3,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-4,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 1,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-4,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-4,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-4,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-4,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-4,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,28": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "river_G"
+				}
+			}
+		},
+		"-4,29": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"-4,30": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "river_C"
+				}
+			}
+		},
+		"-4,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-4,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_9"
+				}
+			}
+		},
+		"-4,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 1,
+					"terrain": "dec_9"
+				}
+			}
+		},
+		"-5,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 4,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-5,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-5,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-5,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-5,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-5,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-5,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"-5,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-5,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-6,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_11"
+				}
+			}
+		},
+		"-6,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_11"
+				}
+			}
+		},
+		"-6,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-6,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-6,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-6,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"-6,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-6,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-7,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_11"
+				}
+			}
+		},
+		"-7,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_10"
+				}
+			}
+		},
+		"-7,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-7,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-7,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-7,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-7,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-7,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-7,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-7,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-7,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-7,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-7,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-7,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-7,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"-7,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-7,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-7,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-8,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_10"
+				}
+			}
+		},
+		"-8,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_10"
+				}
+			}
+		},
+		"-8,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-8,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-8,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-8,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-8,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-8,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-8,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-8,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-8,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-8,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-8,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"-8,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-8,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-8,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-9,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 2,
+					"terrain": "dec_10"
+				}
+			}
+		},
+		"-9,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-9,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-9,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-9,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"-9,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-9,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-9,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 2,
+					"terrain": "dec_12"
+				}
+			}
+		},
+		"-9,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-9,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"-9,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"-9,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-9,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"-9,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_7"
+				}
+			}
+		},
+		"0,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_7"
+				}
+			}
+		},
+		"0,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"0,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,23": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"0,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 5,
+					"terrain": "dec_14"
+				}
+			}
+		},
+		"0,3": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"0,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river_C"
+				}
+			}
+		},
+		"0,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"0,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"0,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"0,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"0,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"0,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"0,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"1,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"1,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"1,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,23": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"1,29": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"1,3": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"2": {
+					"rotation": 0,
+					"terrain": "dec_3"
+				}
+			}
+		},
+		"1,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"1,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"1,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"10,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"10,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"10,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"11,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"11,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"11,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"12,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"12,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,31": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast"
+				}
+			}
+		},
+		"12,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"12,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"13,29": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"13,30": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"13,31": {
+			"tiles": {
+				"0": {
+					"rotation": 4,
+					"terrain": "water"
+				}
+			}
+		},
+		"13,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"13,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"14,29": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_C"
+				}
+			}
+		},
+		"14,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"14,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"14,31": {
+			"tiles": {
+				"0": {
+					"rotation": 4,
+					"terrain": "water"
+				}
+			}
+		},
+		"14,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"14,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"15,27": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"15,28": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"15,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"15,3": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "river_C"
+				}
+			}
+		},
+		"15,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"15,31": {
+			"tiles": {
+				"0": {
+					"rotation": 4,
+					"terrain": "water"
+				}
+			}
+		},
+		"15,4": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"15,5": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"15,6": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "river_H"
+				}
+			}
+		},
+		"15,7": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "river"
+				}
+			}
+		},
+		"15,8": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "river_C"
+				}
+			}
+		},
+		"15,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,23": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast"
+				}
+			}
+		},
+		"16,24": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"16,25": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "coast"
+				}
+			}
+		},
+		"16,26": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"16,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"16,28": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				},
+				"1": {
+					"rotation": 1,
+					"terrain": "dec_18"
+				}
+			}
+		},
+		"16,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"16,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"16,31": {
+			"tiles": {
+				"0": {
+					"rotation": 4,
+					"terrain": "water"
+				}
+			}
+		},
+		"16,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"16,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"16,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"16,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "coast"
+				}
+			}
+		},
+		"17,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"17,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"17,25": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_D"
+				}
+			}
+		},
+		"17,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"17,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"17,28": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"17,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"17,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"17,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"17,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"17,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "coast_C"
+				}
+			}
+		},
+		"18,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"18,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"18,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"18,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				},
+				"1": {
+					"rotation": 1,
+					"terrain": "dec_17"
+				}
+			}
+		},
+		"18,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"18,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river_C"
+				}
+			}
+		},
+		"18,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"18,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"18,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,17": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast"
+				}
+			}
+		},
+		"19,18": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"19,19": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"19,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,20": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"19,21": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_C"
+				}
+			}
+		},
+		"19,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"19,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"19,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"19,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"19,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,5": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"19,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"19,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"19,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"2,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"2,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"2,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,23": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,28": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "river_K"
+				}
+			}
+		},
+		"2,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"2,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"2,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"2,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,16": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"20,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"20,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"20,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"20,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"20,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"20,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"20,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"20,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,4": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "river_B"
+				}
+			}
+		},
+		"20,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"20,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"20,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,13": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast"
+				}
+			}
+		},
+		"21,14": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"21,15": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_C"
+				}
+			}
+		},
+		"21,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"21,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"21,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"21,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"21,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"21,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"21,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river_C"
+				}
+			}
+		},
+		"21,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"21,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"21,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,12": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"22,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"22,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"22,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"22,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"22,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				},
+				"1": {
+					"rotation": 1,
+					"terrain": "dec_13"
+				}
+			}
+		},
+		"22,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"22,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"22,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"22,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"22,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"22,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"23,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"23,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"23,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"23,11": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"23,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"23,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"23,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"23,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"23,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"23,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"23,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"23,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"23,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"23,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"23,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"23,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"23,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"23,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"24,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"24,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"24,10": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_C"
+				}
+			}
+		},
+		"24,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"24,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"24,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"24,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"24,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"24,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"24,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"24,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"24,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"24,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"24,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"24,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"24,9": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast"
+				}
+			}
+		},
+		"25,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"25,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"25,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"25,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"25,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"25,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"25,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"25,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"25,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"25,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"25,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"25,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"25,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "river"
+				}
+			}
+		},
+		"25,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"26,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"26,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"26,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"26,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"26,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"26,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"26,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"26,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"26,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"26,7": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"26,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"26,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"27,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"27,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"27,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"27,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"27,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"27,5": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast"
+				}
+			}
+		},
+		"27,6": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_C"
+				}
+			}
+		},
+		"27,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"27,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"27,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"28,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"28,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"28,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"28,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"28,4": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"28,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"28,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"28,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"29,0": {
+			"tiles": {
+				"0": {
+					"rotation": 1,
+					"terrain": "coast_E"
+				}
+			}
+		},
+		"29,1": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"29,2": {
+			"tiles": {
+				"0": {
+					"rotation": 2,
+					"terrain": "coast_B"
+				}
+			}
+		},
+		"29,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "water"
+				}
+			}
+		},
+		"29,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"29,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"3,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"3,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"3,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				},
+				"1": {
+					"rotation": 0,
+					"terrain": "dec_1"
+				}
+			}
+		},
+		"3,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,23": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"3,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"3,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"3,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"30,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"30,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"30,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"30,3": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"31,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"31,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "water"
+				}
+			}
+		},
+		"4,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,16": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,23": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"4,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"4,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"4,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,23": {
+			"tiles": {
+				"0": {
+					"rotation": 5,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"5,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"5,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"5,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"6,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"6,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"6,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"7,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"7,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"7,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"8,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"8,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"8,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,0": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,1": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,10": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,11": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,12": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,13": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,14": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,15": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,16": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,17": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,18": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,19": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,2": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,20": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,21": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,22": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,23": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,24": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,25": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,26": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,27": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,28": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"9,29": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,3": {
+			"tiles": {
+				"0": {
+					"rotation": 3,
+					"terrain": "river"
+				}
+			}
+		},
+		"9,30": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,31": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,4": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,5": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,6": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,7": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,8": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		},
+		"9,9": {
+			"tiles": {
+				"0": {
+					"rotation": 0,
+					"terrain": "grass"
+				}
+			}
+		}
 	},
-	"0,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"0,2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"0,3": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"0,4": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"0,5": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"0,6": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"0,7": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"1,0": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"1,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"1,2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"1,3": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"1,4": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"1,5": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"1,6": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"1,7": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"10,-1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"10,-2": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"10,-3": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"10,-4": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"10,-5": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"10,0": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"10,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"10,2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"11,-1": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"11,-2": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"11,-3": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"11,-4": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"11,-5": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"11,0": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"11,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"11,2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"2,-1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"2,0": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"2,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"2,2": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"2,3": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"2,4": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"2,5": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"2,6": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"3,-1": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"3,0": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"3,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"3,2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"3,3": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"3,4": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"3,5": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"3,6": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"4,-1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"4,-2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"4,0": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"4,1": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"4,2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"4,3": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"4,4": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"4,5": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"5,-1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"5,-2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"5,0": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"5,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"5,2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"5,3": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"5,4": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"5,5": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"6,-1": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"6,-2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"6,-3": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"6,0": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"6,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"6,2": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"6,3": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"6,4": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"7,-1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"7,-2": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"7,-3": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"7,0": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"7,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"7,2": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"7,3": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"7,4": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"8,-1": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"8,-2": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"8,-3": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"8,-4": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"8,0": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"8,1": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"8,2": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"8,3": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"9,-1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"9,-2": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"9,-3": {
-		"height": 2,
-		"terrain": "grass"
-	},
-	"9,-4": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"9,0": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"9,1": {
-		"height": 1,
-		"terrain": "grass"
-	},
-	"9,2": {
-		"height": 0,
-		"terrain": "grass"
-	},
-	"9,3": {
-		"height": 1,
-		"terrain": "grass"
-	}
+	"height": 32,
+	"version": 2,
+	"width": 32
 }
