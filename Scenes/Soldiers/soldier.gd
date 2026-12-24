@@ -17,7 +17,7 @@ const JUMP_VELOCITY = 4.5
 @export var Health := 100
 @export var soldier :String = "Knight"
 @export var post_priority : Array[String] = ["PRIORITY", "NORMAL","GATE","RANGE"]
-@export var defense_priority : Array[String] = ["WatchTower"]     # knight: empty, archer: ["Defense"]
+@export var defense_priority : Array[String] = ["Tower"]     # knight: empty, archer: ["Defense"]
 
 @export var attack_damage := 10
 @export var attack_interval := 1.5
@@ -153,7 +153,6 @@ func _find_Defenses()-> Node3D:
 		var best := _emptiest(typed)
 		if best != null:
 			return best
-		pass
 	return null
 
 # most free slots wins, the nearest breaks ties

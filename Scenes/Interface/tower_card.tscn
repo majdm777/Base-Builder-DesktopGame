@@ -1,0 +1,262 @@
+[gd_scene format=3 uid="uid://dpm8a1d7w4o8r"]
+
+[ext_resource type="Texture2D" uid="uid://2jtku55genxu" path="res://Assets/Icon/Shikashi's Fantasy Icons Pack v2/#1 - Transparent Icons.png" id="1_ep4wb"]
+[ext_resource type="Script" uid="uid://deoh27frdal63" path="res://Scenes/Interface/tower_card.gd" id="1_jxfp3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jxfp3"]
+atlas = ExtResource("1_ep4wb")
+region = Rect2(128, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_62yky"]
+atlas = ExtResource("1_ep4wb")
+region = Rect2(384, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f4gxd"]
+atlas = ExtResource("1_ep4wb")
+region = Rect2(384, 320, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vshhl"]
+atlas = ExtResource("1_ep4wb")
+region = Rect2(448, 320, 32, 32)
+
+[node name="tower_card" type="PanelContainer" unique_id=1886205089]
+theme_type_variation = &"StatPanel"
+script = ExtResource("1_jxfp3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1198134334]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1633717235]
+layout_mode = 2
+text = "Upgrade"
+horizontal_alignment = 1
+
+[node name="ArcherTower" type="PanelContainer" parent="VBoxContainer" unique_id=2044747796]
+layout_mode = 2
+theme_type_variation = &"PreviewFrame"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/ArcherTower" unique_id=393064328]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/ArcherTower/VBoxContainer" unique_id=1654418614]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/ArcherTower/VBoxContainer/HBoxContainer" unique_id=1643287219]
+layout_mode = 2
+texture = SubResource("AtlasTexture_jxfp3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/ArcherTower/VBoxContainer/HBoxContainer" unique_id=1469731742]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/ArcherTower/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1020520114]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Archery Tower"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/ArcherTower/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1376988330]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="wood" type="Label" parent="VBoxContainer/ArcherTower/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1995546198]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "wood : 22"
+horizontal_alignment = 1
+
+[node name="stone" type="Label" parent="VBoxContainer/ArcherTower/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=996468679]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "stone: 12"
+horizontal_alignment = 1
+
+[node name="iron" type="Label" parent="VBoxContainer/ArcherTower/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1583805973]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "iron: 12"
+horizontal_alignment = 1
+
+[node name="Archery Tower" type="Button" parent="VBoxContainer/ArcherTower/VBoxContainer" unique_id=1144338440]
+layout_mode = 2
+theme_type_variation = &"ButtonActive"
+theme_override_font_sizes/font_size = 10
+text = "Upgrade"
+
+[node name="CatapultTower" type="PanelContainer" parent="VBoxContainer" unique_id=1729417095]
+layout_mode = 2
+theme_type_variation = &"PreviewFrame"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/CatapultTower" unique_id=721182656]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/CatapultTower/VBoxContainer" unique_id=2139151806]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/CatapultTower/VBoxContainer/HBoxContainer" unique_id=1670375768]
+layout_mode = 2
+texture = SubResource("AtlasTexture_62yky")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/CatapultTower/VBoxContainer/HBoxContainer" unique_id=446221827]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/CatapultTower/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1235622768]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Catapult Tower"
+horizontal_alignment = 1
+
+[node name="cost" type="HBoxContainer" parent="VBoxContainer/CatapultTower/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1119801523]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="wood" type="Label" parent="VBoxContainer/CatapultTower/VBoxContainer/HBoxContainer/VBoxContainer/cost" unique_id=1019521122]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "wood : 22"
+horizontal_alignment = 1
+
+[node name="stone" type="Label" parent="VBoxContainer/CatapultTower/VBoxContainer/HBoxContainer/VBoxContainer/cost" unique_id=561272943]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "stone: 12"
+horizontal_alignment = 1
+
+[node name="iron" type="Label" parent="VBoxContainer/CatapultTower/VBoxContainer/HBoxContainer/VBoxContainer/cost" unique_id=269662616]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "iron: 12"
+horizontal_alignment = 1
+
+[node name="CatapultUpgrade" type="Button" parent="VBoxContainer/CatapultTower/VBoxContainer" unique_id=869041823]
+layout_mode = 2
+theme_type_variation = &"ButtonActive"
+theme_override_font_sizes/font_size = 10
+text = "Upgrade"
+
+[node name="Canon Tower" type="PanelContainer" parent="VBoxContainer" unique_id=901523577]
+layout_mode = 2
+theme_type_variation = &"PreviewFrame"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Canon Tower" unique_id=2113355473]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Canon Tower/VBoxContainer" unique_id=2011298891]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Canon Tower/VBoxContainer/HBoxContainer" unique_id=1561192099]
+layout_mode = 2
+texture = SubResource("AtlasTexture_f4gxd")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Canon Tower/VBoxContainer/HBoxContainer" unique_id=2127097888]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/Canon Tower/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=994370977]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Canon Tower"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Canon Tower/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=599919714]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="wood" type="Label" parent="VBoxContainer/Canon Tower/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1175976849]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "wood : 22"
+horizontal_alignment = 1
+
+[node name="stone" type="Label" parent="VBoxContainer/Canon Tower/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1254801934]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "stone: 12"
+horizontal_alignment = 1
+
+[node name="iron" type="Label" parent="VBoxContainer/Canon Tower/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=10765993]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "iron: 12"
+horizontal_alignment = 1
+
+[node name="CanonUpgrade" type="Button" parent="VBoxContainer/Canon Tower/VBoxContainer" unique_id=661849055]
+layout_mode = 2
+theme_type_variation = &"ButtonActive"
+theme_override_font_sizes/font_size = 10
+text = "Upgrade"
+
+[node name="Trap Tower" type="PanelContainer" parent="VBoxContainer" unique_id=1772905369]
+layout_mode = 2
+theme_type_variation = &"PreviewFrame"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Trap Tower" unique_id=1968988165]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Trap Tower/VBoxContainer" unique_id=782507206]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Trap Tower/VBoxContainer/HBoxContainer" unique_id=92034112]
+layout_mode = 2
+texture = SubResource("AtlasTexture_vshhl")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Trap Tower/VBoxContainer/HBoxContainer" unique_id=1240148396]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/Trap Tower/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1396350580]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Trap Tower"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Trap Tower/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1196494175]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="wood" type="Label" parent="VBoxContainer/Trap Tower/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=251238615]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "wood : 22"
+horizontal_alignment = 1
+
+[node name="stone" type="Label" parent="VBoxContainer/Trap Tower/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=586567529]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "stone: 12"
+horizontal_alignment = 1
+
+[node name="iron" type="Label" parent="VBoxContainer/Trap Tower/VBoxContainer/HBoxContainer/VBoxContainer/HBoxContainer" unique_id=1154450098]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 9
+text = "iron: 12"
+horizontal_alignment = 1
+
+[node name="TrapUpgrade" type="Button" parent="VBoxContainer/Trap Tower/VBoxContainer" unique_id=902022305]
+layout_mode = 2
+theme_type_variation = &"ButtonActive"
+theme_override_font_sizes/font_size = 10
+text = "Upgrade"
+
+[connection signal="button_down" from="VBoxContainer/ArcherTower/VBoxContainer/Archery Tower" to="." method="_on_archery_tower_button_down"]
+[connection signal="button_down" from="VBoxContainer/CatapultTower/VBoxContainer/CatapultUpgrade" to="." method="_on_catapult_upgrade_button_down"]
+[connection signal="button_down" from="VBoxContainer/Canon Tower/VBoxContainer/CanonUpgrade" to="." method="_on_canon_upgrade_button_down"]
+[connection signal="button_down" from="VBoxContainer/Trap Tower/VBoxContainer/TrapUpgrade" to="." method="_on_trap_upgrade_button_down"]

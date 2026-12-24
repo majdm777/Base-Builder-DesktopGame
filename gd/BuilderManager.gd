@@ -322,6 +322,8 @@ func SpawnWideCorner():
 	SpawnObj(Wide_Corner)
 	
 
+func SpawnTower():
+	SpawnObj(Packed_Scene.Tower)
 func SpawnWatchTower():
 	SpawnObj(WatchTower)
 func SpawnPost():

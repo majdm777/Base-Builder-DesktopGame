@@ -4,7 +4,7 @@ extends BuildingObject
 const DEFENSE_CARD := preload("res://Scenes/Interface/defense_card.tscn")
 
 
-@export_enum("WatchTower","Catapult") var DefenseType : String = "WatchTower"
+@export_enum("Tower","WatchTower","Catapult") var DefenseType : String = "Tower"
 @export var capacity : int = 4
 @export var damage_per_soldier : int = 15
 @export var attack_interval : float = 1.0
@@ -66,7 +66,7 @@ func _pick_target() -> Node3D:
 
 
 func _attack() -> void:
-	pass
+	_release_all()
 
 
 # ---------------- Garrison ----------------

@@ -178,5 +178,9 @@ func _on_hospital_button_down() -> void:
 
 func _on_water_mill_button_down() -> void:
 	BuilderManager.SpawnWaterMill()
-	pass
+	pass # Replace with function body.
+
+
+func _on_tower_button_down() -> void:
+	BuilderManager.SpawnTower()
 	pass # Replace with function body.
