@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cgy4oojfr474a"
+path="res://.godot/imported/impactWood_light_003.ogg-9ded197256d8c6226a80ccc2c5b84f11.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Audio/Impact sounds/impactWood_light_003.ogg"
+dest_files=["res://.godot/imported/impactWood_light_003.ogg-9ded197256d8c6226a80ccc2c5b84f11.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

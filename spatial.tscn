@@ -692,6 +692,7 @@ transform = Transform3D(0.999999, 0.0014775974, 0.0002730232, -0.0014774898, 0.9
 script = ExtResource("1_pij2x")
 
 [node name="BuiltMap" parent="." unique_id=105014619 instance=ExtResource("2_o3i8t")]
+transform = Transform3D(0.99999964, 0, 0, 0, 0.99999964, 0, 0, 0, 0.9999995, 0, 0, 0)
 
 [node name="CameraRig" type="Node3D" parent="." unique_id=2075760420]
 script = ExtResource("1_3m5f8")

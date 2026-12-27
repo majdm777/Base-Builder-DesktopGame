@@ -54,7 +54,6 @@ func _explode() -> void:
 	area.monitoring = true
 
 	await get_tree().physics_frame        # let the physics server register the area
-	await get_tree().physics_frame
 
 	var who = shooter if is_instance_valid(shooter) else null
 	for body in area.get_overlapping_bodies():

@@ -19,26 +19,38 @@ func _process(delta: float) -> void:
 
 func setup(tower : Node):
 	Tower = tower
-	for cost in Tower.COSTS:
-		var card = $VBoxContainer.get_node(TOWER_CARDS[cost["name"]])
-		for resource in ["wood", "stone", "iron"]:
+	var upgrades : Dictionary = Tower.get_upgrades()
+	for key in upgrades:
+		var scene : PackedScene = upgrades[key]
+		if scene == null or not TOWER_CARDS.has(key):
+			continue
+		var card = $VBoxContainer.get_node(TOWER_CARDS[key])
+
+		# read the costs off the scene's own exports, then throw the instance away
+		var obj = scene.instantiate()
+		var costs := {"wood": obj.WoodCost, "stone": obj.StoneCost, "iron": obj.IronCost}
+		obj.free()
+
+		for resource in costs:
 			var label = card.find_child(resource, true, false) as Label
 			if label:
-				label.text =str(resource) + ": " + str(cost[resource])
-	pass
+				label.text = str(resource) + ": " + str(costs[resource])
 	
 func update():
 	return 
 
 func _on_archery_tower_button_down() -> void:
+	Tower._apply_upgrade(Tower.ARCHERYTOWER)
 	pass # Replace with function body.
 
 
 func _on_catapult_upgrade_button_down() -> void:
+	Tower._apply_upgrade(Tower.CATAPULTTOWER)
 	pass # Replace with function body.
 
 
 func _on_canon_upgrade_button_down() -> void:
+	Tower._apply_upgrade(Tower.CANONTOWER)
 	pass # Replace with function body.
 
 

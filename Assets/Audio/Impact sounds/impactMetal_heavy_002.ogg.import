@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://poop3r8rlovy"
+path="res://.godot/imported/impactMetal_heavy_002.ogg-9f0a279aa691d27b194848b97b14a379.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Audio/Impact sounds/impactMetal_heavy_002.ogg"
+dest_files=["res://.godot/imported/impactMetal_heavy_002.ogg-9f0a279aa691d27b194848b97b14a379.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

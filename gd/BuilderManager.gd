@@ -28,7 +28,6 @@ var Tight_Corner : PackedScene = ResourceLoader.load("res://Scenes/Walls/Stone_C
 var Wide_Corner : PackedScene = ResourceLoader.load("res://Scenes/Walls/Stone_Corner_Wide.tscn")
 
 
-var WatchTower : PackedScene = ResourceLoader.load("res://Scenes/Defense/WatchTower.tscn")
 var Barracks : PackedScene = ResourceLoader.load("res://Scenes/Defense/Barracks.tscn")
 
 
@@ -325,7 +324,7 @@ func SpawnWideCorner():
 func SpawnTower():
 	SpawnObj(Packed_Scene.Tower)
 func SpawnWatchTower():
-	SpawnObj(WatchTower)
+	SpawnObj(Packed_Scene.ArcheryTower)
 func SpawnPost():
 	SpawnObj(Packed_Scene.NormalPost)
 func SpawnPriorityPost():

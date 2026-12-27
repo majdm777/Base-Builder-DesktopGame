@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ckdjpwcj3c511"
+path="res://.godot/imported/footstep_wood_000.ogg-4e2243b327629fefead525c5a012baad.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Audio/Impact sounds/footstep_wood_000.ogg"
+dest_files=["res://.godot/imported/footstep_wood_000.ogg-4e2243b327629fefead525c5a012baad.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

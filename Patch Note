@@ -113,3 +113,5 @@ V1.0.2.19: implementing the map using a table of cells and each cell represent a
             - V1.0.2.19.4: finalized everything that belongs to mapping , added and extra tag in the tiledef and the onjects since soome building requires to be placed beside a river/road/water etc.. so this help us to define the requirements through the tags and the connection between tiledef and the map_grd and the object.
 
 V1.0.2.20: added the raw Tower with its UI in the side panel, still need to add the upgrade mechanism.
+         V1.0.2.20.1: added the canon tower with its sound effects and animation.
+         

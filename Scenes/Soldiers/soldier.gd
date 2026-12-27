@@ -64,7 +64,7 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	$Label3D.text = str(Health)
 	match current_state :
 		
@@ -217,6 +217,7 @@ func on_post_lost():
 	
 func _damage(value : int , entity : Node3D) -> bool:
 	Health -= value
+	entity = entity
 	if Health <= 0:
 		is_alive = false
 		GameManager.Soldiers[soldier] -= 1
